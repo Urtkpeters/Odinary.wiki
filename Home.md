@@ -1,25 +1,25 @@
-Top down shooter
+# Top down shooter
     Think Galaga
     Running through the office
     Levels progress like Mario 1
-Pitfalls
+# Pitfalls
     404 floor not found
     Run into cube walls
     Food coma?
-Monsters
+# Monsters
     Bugs
         Low - Collision
         Medium - Ranged
         High - Collision
         Today - Ranged
         Tombstone - Special
-Consumables
+# Consumables
     Earnings - What you buy the consumables with.
     PTO - Extra lives
     Nespresso Capsules - Faster movement speed
     Windows Updates - Faster laptop recharge
     IDE Upgrades - Better Guns
-Guns
+# Guns
     Upgrades are like a tree, not in a line
         Notepad
         Notepad++
@@ -29,10 +29,10 @@ Guns
         Mule Studio
         IntelliJ
         Netbeans
-Bomb is Laptop Overheating
+# Bomb is Laptop Overheating
     Uses energy bar at the bottom
     Starts full and once used recharges slowly
-Control Scheme
+# Control Scheme
     W - Up
     A - Left
     S - Down
@@ -40,7 +40,7 @@ Control Scheme
     J - Shoot
     K - Bomb
     Space - Pause
-Enemies
+# Enemies
     Bugs are primary enemies
     Color coded per the ViewPoint ticket color system
     Tombstone is boss bug and has a special attack that drops a tombstone
