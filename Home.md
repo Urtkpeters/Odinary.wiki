@@ -16,7 +16,7 @@
 # Consumables
     Earnings - What you buy the consumables with.
     PTO - Extra lives
-    Nespresso Capsules - Faster movement speed
+    Capsules - Faster movement speed
     Windows Updates - Faster laptop recharge
     IDE Upgrades - Better Guns
 # Guns
@@ -42,5 +42,5 @@
     Space - Pause
 # Enemies
     Bugs are primary enemies
-    Color coded per the ViewPoint ticket color system
+    Color coded per the ticket color system
     Tombstone is boss bug and has a special attack that drops a tombstone
